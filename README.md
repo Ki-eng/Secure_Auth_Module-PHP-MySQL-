@@ -30,7 +30,7 @@ PHP 8+, MySQL/MariaDB, PDO, HTML/CSS. No frameworks.
    ```
 
 ## Screenshots
-|![Register](https://github.com/Ki-eng/Secure_Auth_Module-PHP-MySQL-/blob/5bbe14856f350fc9f550fdbd7deff3f4c9c44d70/screenshots/1.png) (https://github.com/Ki-eng/Secure_Auth_Module-PHP-MySQL-/blob/8aaee3f76b3a06c016642f0d9e9e8d97842f62e1/screenshots/1a.png) (https://github.com/Ki-eng/Secure_Auth_Module-PHP-MySQL-/blob/8aaee3f76b3a06c016642f0d9e9e8d97842f62e1/screenshots/1b.png)(https://github.com/Ki-eng/Secure_Auth_Module-PHP-MySQL-/blob/8aaee3f76b3a06c016642f0d9e9e8d97842f62e1/screenshots/1c.png)| 
+|![Register](https://github.com/Ki-eng/Secure_Auth_Module-PHP-MySQL-/blob/5bbe14856f350fc9f550fdbd7deff3f4c9c44d70/screenshots/1.png) |![Register-username-error](https://github.com/Ki-eng/Secure_Auth_Module-PHP-MySQL-/blob/8aaee3f76b3a06c016642f0d9e9e8d97842f62e1/screenshots/1a.png)-|![Register-email-error](https://github.com/Ki-eng/Secure_Auth_Module-PHP-MySQL-/blob/8aaee3f76b3a06c016642f0d9e9e8d97842f62e1/screenshots/1b.png)|![Register-password-error](https://github.com/Ki-eng/Secure_Auth_Module-PHP-MySQL-/blob/8aaee3f76b3a06c016642f0d9e9e8d97842f62e1/screenshots/1c.png)| 
 ## Project structure
 
 ```
@@ -81,7 +81,7 @@ require_role('admin');    // admins only
 
 ## What I learned
 
-[In this i have learned: why hashing differs from encryption, how CSRF works, or why the lockout is keyed on email and IP together.]
+In this, I have learned why hashing differs from encryption and how CSRF works. Why the lockout is keyed on email and IP together.
 
 ## Author
 
