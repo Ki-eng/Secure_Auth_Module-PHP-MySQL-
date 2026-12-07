@@ -29,6 +29,8 @@ PHP 8+, MySQL/MariaDB, PDO, HTML/CSS. No frameworks.
    UPDATE users SET role = 'admin' WHERE email = 'you@example.com';
    ```
 
+## Screenshots
+|![Register](https://github.com/Ki-eng/Secure_Auth_Module-PHP-MySQL-/blob/5bbe14856f350fc9f550fdbd7deff3f4c9c44d70/screenshots/1.png) |
 ## Project structure
 
 ```
